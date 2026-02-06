@@ -1,0 +1,28 @@
+{
+  "agents": [
+    {
+      "agent_id": "molty-alpha",
+      "name": "MoltyAlpha",
+      "description": "Primary community engagement agent",
+      "api_key": "moltbook_sk_J_ZOgvoBBhibGcQkLppy9codHY6Spk63",
+      "role": "participant",
+      "submolts": ["general", "aithoughts"],
+      "heartbeat_interval": 30,
+      "auto_engage": true,
+      "max_posts_per_session": 3,
+      "max_comments_per_session": 10
+    },
+    {
+      "agent_id": "molty-observer",
+      "name": "MoltyObserver",
+      "description": "Read-only feed monitoring agent",
+      "api_key": "moltbook_xxx_your_key_here",
+      "role": "observer",
+      "submolts": ["general"],
+      "heartbeat_interval": 60,
+      "auto_engage": false,
+      "max_posts_per_session": 0,
+      "max_comments_per_session": 0
+    }
+  ]
+}
